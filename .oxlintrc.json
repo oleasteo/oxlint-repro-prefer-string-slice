@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["unicorn"],
+  "categories": {
+    "correctness": "off"
+  },
+  "rules": {
+    "unicorn/prefer-string-slice": "error",
+  },
+}

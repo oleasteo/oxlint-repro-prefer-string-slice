@@ -1,0 +1,19 @@
+{
+  "name": "repro-oxlint-no-restricted-imports",
+  "version": "1.0.0",
+  "description": "",
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "lint:fix": "oxlint --type-aware --fix linted.ts",
+    "prepare": "cp original.ts linted.ts",
+    "compare": "node original.ts && node linted.ts",
+    "start": "npm run prepare && npm run lint:fix && npm run compare"
+  },
+  "devDependencies": {
+    "oxlint": "latest",
+    "oxlint-tsgolint": "latest"
+  }
+}
